@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Campus Life & Gallery | Excellence Academy</title>
+    <meta name="description" content="Explore photos of Excellence Academy facilities including science labs, sports fields, modern classrooms, and school events.">
+    <link rel="canonical" href="https://school.sch.ng/gallery.html">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-graduation-cap"></i> EXCELLENCE ACADEMY</a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="academics.html">Academics</a></li>
+                <li><a href="gallery.html" class="active">Gallery</a></li>
+                <li><a href="index.html#admission">Admissions</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <header class="page-header">
+        <h1>Campus Life & Facilities Gallery</h1>
+        <p>A glimpse into learning, sports, lab practicals, and extracurricular activities.</p>
+    </header>
+
+    <main class="container">
+        <!-- Category Filter Controls -->
+        <div class="gallery-filters">
+            <button class="filter-btn active" data-filter="all">All Photos</button>
+            <button class="filter-btn" data-filter="classrooms">Classrooms</button>
+            <button class="filter-btn" data-filter="labs">Labs & Tech</button>
+            <button class="filter-btn" data-filter="sports">Sports</button>
+            <button class="filter-btn" data-filter="events">Events</button>
+        </div>
+
+        <!-- Filterable Grid -->
+        <div class="gallery-grid">
+            <div class="gallery-item" data-category="classrooms">
+                <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=600&q=80" alt="Interactive Classroom">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <h4>Smart Interactive Classroom</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="labs">
+                <img src="https://images.unsplash.com/photo-1562774053-701939374585?auto=format&fit=crop&w=600&q=80" alt="Chemistry Laboratory">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <h4>Advanced Chemistry Practical Lab</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="sports">
+                <img src="https://images.unsplash.com/photo-1574629810360-7efbbe195018?auto=format&fit=crop&w=600&q=80" alt="Soccer Field">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <h4>Annual Inter-House Sports Tournament</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="labs">
+                <img src="https://images.unsplash.com/photo-1531482615713-2afd69097998?auto=format&fit=crop&w=600&q=80" alt="ICT Robotics Station">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <h4>ICT & Computer Coding Station</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="events">
+                <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=600&q=80" alt="Graduation Ceremony">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <h4>Valedictory & Graduation Ceremony</h4>
+                </div>
+            </div>
+
+            <div class="gallery-item" data-category="classrooms">
+                <img src="https://images.unsplash.com/photo-1577896851231-70ef18881754?auto=format&fit=crop&w=600&q=80" alt="Library Study Hub">
+                <div class="gallery-overlay">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <h4>Central Library & Quiet Reading Hub</h4>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal Target -->
+    <div class="lightbox-modal" id="lightboxModal">
+        <div class="lightbox-content">
+            <span class="lightbox-close">&times;</span>
+            <img src="" id="lightboxImg" alt="Enlarged gallery preview">
+            <p class="lightbox-caption" id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Excellence Academy. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
